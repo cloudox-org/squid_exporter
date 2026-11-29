@@ -4,8 +4,8 @@
 
 Name:    squid_exporter
 Version: 1.13.0
-Release: 1%{?dist}
-Summary: Prometheus Squid proxy metric exporter
+Release: 2%{?dist}
+Summary: Prometheus exporter for Squid proxy metrics
 License: MIT
 URL:     https://github.com/boynux/squid-exporter
 
@@ -53,5 +53,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 1.13.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.13.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 1.13.0-1
 - Initial packaging for the 1.13.0 branch
